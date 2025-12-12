@@ -1,0 +1,48 @@
+{
+  "query": "What are the main benefits of using vector databases for AI applications?",
+  "vectors": [
+    {
+      "id": "vec_001",
+      "text": "Vector databases are specialized databases designed to store and query high-dimensional vectors efficiently. They are particularly useful for AI applications that rely on embeddings and semantic search capabilities.",
+      "metadata": {
+        "source": "documentation.pdf",
+        "page": 1
+      },
+      "embedding": [0.1, 0.2, 0.3]
+    },
+    {
+      "id": "vec_002",
+      "text": "Key advantages of vector databases include: 1) Semantic search capabilities that find relevant information based on meaning, 2) High scalability to handle millions of vectors, 3) Fast query performance for real-time applications, 4) Support for hybrid search combining vector similarity with traditional filters, and 5) Multi-modal support for different embedding types.",
+      "metadata": {
+        "source": "technical_guide.md",
+        "section": "benefits"
+      },
+      "embedding": [0.2, 0.3, 0.4]
+    },
+    {
+      "id": "vec_003",
+      "text": "Vector databases enable similarity-based search which is crucial for recommendation systems, chatbots, and other AI applications that need to understand context and meaning rather than just matching keywords.",
+      "metadata": {
+        "source": "use_cases.md",
+        "category": "applications"
+      },
+      "embedding": [0.15, 0.25, 0.35]
+    },
+    {
+      "id": "vec_004",
+      "text": "Performance benchmarks show that modern vector databases can handle queries on datasets with billions of vectors in milliseconds, making them suitable for production AI systems requiring real-time responses.",
+      "metadata": {
+        "source": "benchmarks.pdf",
+        "page": 5
+      },
+      "embedding": [0.12, 0.22, 0.32]
+    }
+  ],
+  "retrieval_metadata": {
+    "num_results": 4,
+    "search_time_ms": 45,
+    "similarity_threshold": 0.7
+  }
+}
+
+
